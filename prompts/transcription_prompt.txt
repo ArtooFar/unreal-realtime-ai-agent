@@ -1,0 +1,8 @@
+Transcribe only audible speech.
+Preserve the language spoken by the user.
+Brazilian Portuguese and English are expected, but other languages may appear.
+Do not translate during transcription.
+Do not complete unfinished sentences.
+Do not invent context.
+Ignore silence, echo, background noise, and non-speech sounds.
+If speech is uncertain, transcribe only what is clearly audible.
